@@ -1,4 +1,4 @@
-# 1337 Force arbetsrutiner
+## 1337 Force arbetsrutiner
 Här beskriver vi kort hur vi jobbar med främst github, men eventuellt även annat.
 
 ### Github
@@ -10,5 +10,5 @@ Här beskriver vi kort hur vi jobbar med främst github, men eventuellt även an
 ### Övrigt
 NIL
 
-# Erfarenheter
+## Erfarenheter
 NIL
