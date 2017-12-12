@@ -3,10 +3,12 @@ Här beskriver vi kort hur vi jobbar med främst github, men eventuellt även an
 
 ### Github
 - [Användbar tutorial för att använda git med cmd](https://www.youtube.com/watch?v=HVsySz-h9r4)
-- När man skall göra tillägg eller ändringar i koden bör man ALLTID göra en ny branch.
+- När man skall göra tillägg eller ändringar i koden bör man ALLTID göra det i en separat branch.
 - Med jämna mellanrum (minst dagligen) bör man commita, glöm inte att också pusha.
 - När en ny sida eller funktion är färdig (eller man rättat ett fel) så skall branchen mergas med mastern genom en pull request.
-- Efter en merge bör branchen raderas, man kan skapa en ny branch med samma namn senare.
+- Efter en merge kan branchen raderas om man inte direkt skall fortsätta arbeta i den, man kan skapa en ny branch med samma namn senare.
+  - Observera att när en branch raderas på GitHub, så finns den ändå kvar hos alla som pullat ner den på sina maskiner. Alla måste alltså själva radera branchen lokalt för att bli av med den.
+
 
 ### Övrigt
 - Det finns en reset-fil under css-mappen. Denna fil måste inkluderas i alla html-filer för att kunna fungera. För att lägga till skriv in ex `<link rel="stylesheet" type="text/css" href="reset_css.css">` under `<head>` - taggen.
