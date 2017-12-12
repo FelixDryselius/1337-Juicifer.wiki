@@ -8,7 +8,7 @@ Här beskriver vi kort hur vi jobbar med främst github, men eventuellt även an
 - Efter en merge bör branchen raderas, man kan skapa en ny branch med samma namn senare.
 
 ### Övrigt
-NIL
+- Det finns en reset-fil under css-mappen. Denna fil måste inkluderas i alla html-filer för att kunna fungera. För att lägga till skriv in ex `<link rel="stylesheet" type="text/css" href="reset_css.css">` under `<head>` - taggen.
 
 ## Erfarenheter
 NIL
