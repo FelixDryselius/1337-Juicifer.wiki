@@ -2,6 +2,7 @@
 Här beskriver vi kort hur vi jobbar med främst github, men eventuellt även annat.
 
 ### Github
+- [Kort förklaring av gits struktur](https://www.youtube.com/watch?v=OqmSzXDrJBk)
 - [Användbar tutorial för att använda git med cmd](https://www.youtube.com/watch?v=HVsySz-h9r4)
 - När man skall göra ändringar i koden som kan påverka delar som andra arbetar med bör man göra det i en separat branch.
 - Med jämna mellanrum (minst dagligen) bör man commita, glöm inte att också pusha.
