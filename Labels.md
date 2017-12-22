@@ -1,4 +1,4 @@
-## Labels: *How to interpret and use them*
+## *How to interpret and use them*
 
 *PRIO*
 - These are fixes that should be prioritized, either because the are stalling other parts of the code or because they are detrimental for the success of the project.
