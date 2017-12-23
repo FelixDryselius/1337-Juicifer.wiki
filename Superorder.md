@@ -15,7 +15,7 @@ function superOrder() {<br>
 function drink() {<br>
 this.type = "",<br>
 this.size = 0,<br>
-this.ingredients = [0,0,0,0,0,0],<br>
+this.ingredients = [0,0,0,0,0,0],<br> *toping is always at pos '0', base at pos '5'
 this.prize = 0,<br>
 this.aborted = false,<br>
 this.tempId = -1<br>
