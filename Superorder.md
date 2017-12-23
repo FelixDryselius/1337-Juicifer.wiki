@@ -1,3 +1,22 @@
-### Skiss över superorderns flöde
-![bild1](http://lerskall.se/1337%20Force/Office%20Lens_20171219_155828_processed.jpg)
+### Skiss över superorderns flöde:
+<img src="http://lerskall.se/1337%20Force/Office%20Lens_20171219_155828_processed.jpg" width="650px">
 
+### Hur den uppdaterade definitionen av `superOrder` och `drink` ser ut: 
+Koden finns i `cv_script.js`.
+
+function superOrder() {<br>
+  this.drinks = [],<br>
+  this.activeDrink = 0,<br>
+  this.done = false,<br>
+  this.orderTime = null,<br>
+  this.finishTime = null<br>
+};
+
+function drink() {<br>
+this.type = "",<br>
+this.size = 0,<br>
+this.ingredients = [0,0,0,0,0,0],<br>
+this.prize = 0,<br>
+this.aborted = false,<br>
+this.tempId = -1<br>
+};
