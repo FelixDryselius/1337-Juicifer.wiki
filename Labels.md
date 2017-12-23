@@ -23,3 +23,6 @@
 
 *question*
 - Similar to *help wanted*, but here the issue itself comprises the question you need answered.
+
+*wontfix*
+- Similar to *invalid*, but here it is a real issue but it doesn't need fixing the issue can be left in.
